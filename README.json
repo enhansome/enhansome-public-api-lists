@@ -49,7 +49,7 @@
                 "open_issues": 67,
                 "owner": "AniList",
                 "repo": "docs",
-                "stars": 1351,
+                "stars": 1352,
                 "topics": [
                   "anichart",
                   "anilist",
@@ -372,7 +372,7 @@
                 "open_issues": 12,
                 "owner": "davemachado",
                 "repo": "public-api",
-                "stars": 1723,
+                "stars": 1724,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:14:17.234Z"
@@ -523,7 +523,7 @@
                 "open_issues": 9,
                 "owner": "andyklimczak",
                 "repo": "TheReportOfTheWeek-API",
-                "stars": 65,
+                "stars": 66,
                 "topics": [
                   "api",
                   "drink",
@@ -777,11 +777,11 @@
                 "id": 25596429,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T22:29:20Z",
-                "open_issues": 44,
+                "last_commit": "2026-11-28T15:28:36Z",
+                "open_issues": 46,
                 "owner": "Hipo",
                 "repo": "university-domains-list",
-                "stars": 1686,
+                "stars": 1685,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:14:17.234Z"
@@ -950,7 +950,7 @@
                 "open_issues": 5,
                 "owner": "HackerNews",
                 "repo": "API",
-                "stars": 13462,
+                "stars": 13463,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:14:17.234Z"
@@ -1244,7 +1244,7 @@
                 "open_issues": 8,
                 "owner": "shevabam",
                 "repo": "breaking-bad-quotes",
-                "stars": 474,
+                "stars": 475,
                 "topics": [
                   "api",
                   "breaking-bad",
@@ -1343,7 +1343,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:49:14.400Z",
+    "last_updated": "2026-11-28T22:17:18.406Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of free public APIs — searchable, community-maintained, with a free JSON API.",
@@ -1352,10 +1352,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-09-14T07:19:57Z",
-      "open_issues": 282,
+      "open_issues": 283,
       "owner": "public-api-lists",
       "repo": "public-api-lists",
-      "stars": 16481,
+      "stars": 16483,
       "topics": [
         "api",
         "api-list",
