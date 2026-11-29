@@ -81,7 +81,7 @@
                 "id": 28979124,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-19T02:34:38Z",
+                "last_commit": "2026-11-29T22:08:24Z",
                 "open_issues": 20,
                 "owner": "harvardartmuseums",
                 "repo": "api-docs",
@@ -117,7 +117,7 @@
                 "open_issues": 0,
                 "owner": "fedeperin",
                 "repo": "potterapi",
-                "stars": 127,
+                "stars": 128,
                 "topics": [
                   "api",
                   "espanol",
@@ -523,7 +523,7 @@
                 "open_issues": 9,
                 "owner": "andyklimczak",
                 "repo": "TheReportOfTheWeek-API",
-                "stars": 66,
+                "stars": 67,
                 "topics": [
                   "api",
                   "drink",
@@ -588,7 +588,7 @@
                 "open_issues": 60,
                 "owner": "Bungie-net",
                 "repo": "api",
-                "stars": 1308,
+                "stars": 1309,
                 "topics": [
                   "bnet",
                   "bungie",
@@ -777,8 +777,8 @@
                 "id": 25596429,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:28:36Z",
-                "open_issues": 46,
+                "last_commit": "2026-11-29T15:00:06Z",
+                "open_issues": 43,
                 "owner": "Hipo",
                 "repo": "university-domains-list",
                 "stars": 1685,
@@ -830,7 +830,7 @@
                 "open_issues": 33,
                 "owner": "D3vd",
                 "repo": "Meme_Api",
-                "stars": 890,
+                "stars": 889,
                 "topics": [
                   "api",
                   "meme",
@@ -906,7 +906,7 @@
                 "open_issues": 79,
                 "owner": "r-spacex",
                 "repo": "SpaceX-API",
-                "stars": 10919,
+                "stars": 10918,
                 "topics": [
                   "api",
                   "capsule",
@@ -950,7 +950,7 @@
                 "open_issues": 5,
                 "owner": "HackerNews",
                 "repo": "API",
-                "stars": 13463,
+                "stars": 13465,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:14:17.234Z"
@@ -1343,7 +1343,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:17:18.406Z",
+    "last_updated": "2026-11-29T22:20:39.598Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of free public APIs — searchable, community-maintained, with a free JSON API.",
@@ -1352,10 +1352,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-09-14T07:19:57Z",
-      "open_issues": 283,
+      "open_issues": 298,
       "owner": "public-api-lists",
       "repo": "public-api-lists",
-      "stars": 16483,
+      "stars": 16492,
       "topics": [
         "api",
         "api-list",
